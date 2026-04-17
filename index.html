@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Octo Link - Web Development & Digital Marketing</title>
+    <meta name="description"
+        content="At Octo Link, we engineer high-performance digital solutions and launch relentless marketing campaigns. We are your partner for total market dominance.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- خلفية الضباب التكنولوجي -->
+    <div class="fog-container">
+        <div class="fog-blob blob1"></div>
+        <div class="fog-blob blob2"></div>
+        <div class="fog-blob blob3"></div>
+    </div>
+    <!-- لوحة الرسم التي ستقوم برسم خطوط النيون -->
+    <canvas id="circuitCanvas"></canvas>
+    <img id="centerLogo" src="logo.png" alt="Octopus Logo" />
+    <nav class="nav-a">
+        <div class="cn">
+            <div class="logo2">
+                <img src="imgs/logo2.png" alt="Octo Link Logo">
+                <h1>cto <span>Link</span></h1>
+            </div>
+            <ul>
+                <li><a href="#services" class="button1">services</a></li>
+                <li><a href="#portfolio" class="button1">our work</a></li>
+                <li><a href="#about" class="button1">about agency</a></li>
+                <li><a href="#contact" class="button1">contact</a></li>
+            </ul>
+            <a href="pricing.html" class="synthwave-laser-button Prices">get quote <span>$</span></a>
+        </div>
+    </nav>
+    <ul class="TabBar">
+        <li><a href="#services" class="button1">services</a></li>
+        <li><a href="#portfolio" class="button1">our work</a></li>
+        <li><a href="#about" class="button1">about agency</a></li>
+        <li><a href="#contact" class="button1">contact</a></li>
+    </ul>
+
+    <!-- Header / Hero Section -->
+    <header class="hero-section">
+        <div class="cn">
+            <div class="hero-left">
+                <h2>Code That <br> <span>Builds</span>.<br>Reach That <br> <span>Conquers</span>.</h2>
+                <p class="desc_p">At Octo Link, we engineer high-performance digital solutions and launch relentless
+                    marketing campaigns. We are your partner for total market dominance.</p>
+                <div class="button-hero">
+                    <a href="pricing.html" class="button1 action-btn hero-bt">Web Development</a>
+                    <a href="pricing.html" class="button1 action-btn">Digital Marketing</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <!-- شكل الموبايل لعرض الفيديوهات -->
+                <div class="mobile-mockup">
+                    <!-- استبدل "your_video.mp4" بمسار الفيديو بتاعك -->
+                    <video src="imgs/hero-video.mp4" autoplay loop muted playsinline></video>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="cn">
+            <h2 class="section-title">Our <span>Services</span></h2>
+            <div class="services-grid">
+
+                <!-- Card 1 -->
+                <div class="service-card">
+                    <div class="dots-bg"></div>
+                    <div class="icon-wrap">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M21 16V8C21 6.89543 20.1046 6 19 6H5C3.89543 6 3 6.89543 3 8V16C3 17.1046 3.89543 18 5 18H19C20.1046 18 21 17.1046 21 16ZM5 8H19V14H5V8Z"
+                                fill="currentColor" />
+                            <rect x="8" y="19" width="8" height="2" rx="1" fill="currentColor" />
+                        </svg>
+                    </div>
+                    <h3>Web Design & Development</h3>
+                    <p>Professional, responsive website design helping you present your services in the best possible
+                        way.</p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="service-card">
+                    <div class="dots-bg" style="left:80%"></div>
+                    <div class="icon-wrap">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M17 2H7C5.89543 2 5 2.89543 5 4V20C5 21.1046 5.89543 22 7 22H17C18.1046 22 19 21.1046 19 20V4C19 2.89543 18.1046 2 17 2ZM7 4H17V18H7V4ZM12 20.5C11.7239 20.5 11.5 20.2761 11.5 20C11.5 19.7239 11.7239 19.5 12 19.5C12.2761 19.5 12.5 19.7239 12.5 20C12.5 20.2761 12.2761 20.5 12 20.5Z"
+                                fill="currentColor" />
+                        </svg>
+                    </div>
+                    <h3>Mobile App Development</h3>
+                    <p>Developing modern Android and iOS applications with powerful user experiences to support your
+                        business expansion.</p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="service-card">
+                    <div class="dots-bg"></div>
+                    <div class="icon-wrap">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22ZM12 20C16.4183 20 20 16.4183 20 12C20 7.58172 16.4183 4 12 4C7.58172 4 4 7.58172 4 12C4 16.4183 7.58172 20 12 20ZM11 6H13V18H11V6ZM6 11H18V13H6V11Z"
+                                fill="currentColor" />
+                        </svg>
+                    </div>
+                    <h3>Digital Marketing Services</h3>
+                    <p>Strategic digital marketing plans that help brands grow and reach the right customers.</p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="service-card">
+                    <div class="dots-bg" style="left:70%;top:10%"></div>
+                    <div class="icon-wrap">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M15.5 14H14.71L14.43 13.73C15.41 12.59 16 11.11 16 9.5C16 5.91 13.09 3 9.5 3C5.91 3 3 5.91 3 9.5C3 13.09 5.91 16 9.5 16C11.11 16 12.59 15.41 13.73 14.43L14 14.71V15.5L19 20.49L20.49 19L15.5 14ZM9.5 14C7.01 14 5 11.99 5 9.5C5 7.01 7.01 5 9.5 5C11.99 5 14 7.01 14 9.5C14 11.99 11.99 14 9.5 14Z"
+                                fill="currentColor" />
+                        </svg>
+                    </div>
+                    <h3>Search Engine Optimization</h3>
+                    <p>Website optimization for search engines, improving structure and content to increase visibility
+                        and reach.</p>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="service-card">
+                    <div class="dots-bg"></div>
+                    <div class="icon-wrap">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M7 18H17V16H7V18ZM17 14H7V12H17V14ZM8 12H7V14H8V12ZM8 16H7V18H8V16ZM19 3H5C3.9 3 3 3.9 3 5V19C3 20.1 3.9 21 5 21H19C20.1 21 21 20.1 21 19V5C21 3.9 20.1 3 19 3ZM19 19H5V5H19V19Z"
+                                fill="currentColor" />
+                        </svg>
+                    </div>
+                    <h3>ERP System</h3>
+                    <p>Systems helping organize operations, tasks, and follow performance while managing project
+                        resources.</p>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="service-card">
+                    <div class="dots-bg" style="left:80%;top:30%"></div>
+                    <div class="icon-wrap">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M12 21.35L10.55 20.03C5.4 15.36 2 12.28 2 8.5C2 5.42 4.42 3 7.5 3C9.24 3 10.91 3.81 12 5.09C13.09 3.81 14.76 3 16.5 3C19.58 3 22 5.42 22 8.5C22 12.28 18.6 15.36 13.46 20.04L12 21.35Z"
+                                fill="currentColor" />
+                        </svg>
+                    </div>
+                    <h3>CRM System</h3>
+                    <p>CRM solutions that help organize customer data, follow sales, and communicate with high
+                        efficiency.</p>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="service-card">
+                    <div class="dots-bg"></div>
+                    <div class="icon-wrap">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M19.35 10.04C18.67 6.59 15.64 4 12 4C9.11 4 6.6 5.64 5.35 8.04C2.34 8.36 0 10.91 0 14C0 17.31 2.69 20 6 20H19C21.76 20 24 17.76 24 15C24 12.36 21.95 10.22 19.35 10.04Z"
+                                fill="currentColor" />
+                        </svg>
+                    </div>
+                    <h3>Web Hosting</h3>
+                    <p>Stable and fast hosting providing an optimal environment to run your websites without
+                        interruption.</p>
+                </div>
+                <!-- Card 8 -->
+                <div class="service-card">
+                    <div class="dots-bg" style="left:20%;top:70%"></div>
+                    <div class="icon-wrap">
+                        <svg viewBox="0 0 24 24">
+                            <path
+                                d="M7 18C5.9 18 5.01 18.9 5.01 20C5.01 21.1 5.9 22 7 22C8.1 22 9 21.1 9 20C9 18.9 8.1 18 7 18ZM1 2V4H3L6.6 11.59L5.24 14.04C5.09 14.32 5 14.65 5 15C5 16.1 5.9 17 7 17H19V15H7.42C7.28 15 7.17 14.89 7.17 14.75L7.2 14.63L8.1 13H15.55C16.3 13 16.96 12.59 17.3 11.97L20.88 5.48C20.96 5.34 21 5.17 21 5C21 4.45 20.55 4 20 4H5.21L4.27 2H1ZM17 18C15.9 18 15.01 18.9 15.01 20C15.01 21.1 15.9 22 17 22C18.1 22 19 21.1 19 20C19 18.9 18.1 18 17 18Z"
+                                fill="currentColor" />
+                        </svg>
+                    </div>
+                    <h3>E-commerce Development</h3>
+                    <p>Building easy-to-use e-commerce stores with clear purchasing processes to help increase sales.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Portfolio Section -->
+    <section class="portfolio-section" id="portfolio">
+        <div class="cn">
+            <h2 class="section-title">Our <span>Works</span></h2>
+            <!-- Filter Tabs -->
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All Works</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="marketing">Digital Marketing</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item web">
+                    <div class="mobile-frame">
+                        <div class="speaker-grill"></div>
+                        <div class="screen-container">
+                            <img src="imgs/tast.png"
+                                alt="Web Project" class="long-img">
+                        </div>
+                        <div class="frame-content">
+                            <h4>Web Project 1</h4>
+                            <a href="#" class="visit-site-btn">Visit Website</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item web">
+                    <div class="mobile-frame">
+                        <div class="speaker-grill"></div>
+                        <div class="screen-container">
+                            <img src="imgs/tast2.png"
+                                alt="Web Project" class="long-img">
+                        </div>
+                        <div class="frame-content">
+                            <h4>Web Project 2</h4>
+                            <a href="#" class="visit-site-btn">Visit Website</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item web">
+                    <div class="mobile-frame">
+                        <div class="speaker-grill"></div>
+                        <div class="screen-container">
+                            <img src="imgs/test3.png"
+                                alt="Web Project" class="long-img">
+                        </div>
+                        <div class="frame-content">
+                            <h4>Web Project 3</h4>
+                            <a href="#" class="visit-site-btn">Visit Website</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item web">
+                    <div class="mobile-frame">
+                        <div class="speaker-grill"></div>
+                        <div class="screen-container">
+                            <img src="imgs/test4.png"
+                                alt="Web Project" class="long-img">
+                        </div>
+                        <div class="frame-content">
+                            <h4>Web Project 4</h4>
+                            <a href="#" class="visit-site-btn">Visit Website</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item web">
+                    <div class="mobile-frame">
+                        <div class="speaker-grill"></div>
+                        <div class="screen-container">
+                            <img src="imgs/test5.png"
+                                alt="Web Project" class="long-img">
+                        </div>
+                        <div class="frame-content">
+                            <h4>Web Project 5</h4>
+                            <a href="#" class="visit-site-btn">Visit Website</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item web">
+                    <div class="mobile-frame">
+                        <div class="speaker-grill"></div>
+                        <div class="screen-container">
+                            <img src="imgs/test6.png"
+                                alt="Web Project" class="long-img">
+                        </div>
+                        <div class="frame-content">
+                            <h4>Web Project 6</h4>
+                            <a href="#" class="visit-site-btn">Visit Website</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item web">
+                    <div class="mobile-frame">
+                        <div class="speaker-grill"></div>
+                        <div class="screen-container">
+                            <img src="imgs/test7.png"
+                                alt="Web Project" class="long-img">
+                        </div>
+                        <div class="frame-content">
+                            <h4>Web Project 7</h4>
+                            <a href="#" class="visit-site-btn">Visit Website</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item web">
+                    <div class="mobile-frame">
+                        <div class="speaker-grill"></div>
+                        <div class="screen-container">
+                            <img src="imgs/test8.jpg"
+                                alt="Web Project" class="long-img">
+                        </div>
+                        <div class="frame-content">
+                            <h4>Web Project 8</h4>
+                            <a href="#" class="visit-site-btn">Visit Website</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item marketing">
+                    <div class="mobile-frame">
+                        <div class="speaker-grill"></div>
+                        <div class="screen-container">
+                            <img src="https://images.unsplash.com/photo-1557838923-2985c318be48?q=80&w=600&h=3000&auto=format&fit=crop"
+                                alt="Marketing Project" class="long-img">
+                        </div>
+                        <div class="frame-content">
+                            <h4>Marketing 1</h4>
+                            <a href="#" class="visit-site-btn">Visit Campaign</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item marketing">
+                    <div class="mobile-frame">
+                        <div class="speaker-grill"></div>
+                        <div class="screen-container">
+                            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=600&h=3000&auto=format&fit=crop"
+                                alt="Marketing Project" class="long-img">
+                        </div>
+                        <div class="frame-content">
+                            <h4>Marketing 2</h4>
+                            <a href="#" class="visit-site-btn">Visit Campaign</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item marketing">
+                    <div class="mobile-frame">
+                        <div class="speaker-grill"></div>
+                        <div class="screen-container">
+                            <img src="https://images.unsplash.com/photo-1557838923-2985c318be48?q=80&w=600&h=3000&auto=format&fit=crop"
+                                alt="Marketing Project" class="long-img">
+                        </div>
+                        <div class="frame-content">
+                            <h4>Marketing 3</h4>
+                            <a href="#" class="visit-site-btn">Visit Campaign</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item marketing">
+                    <div class="mobile-frame">
+                        <div class="speaker-grill"></div>
+                        <div class="screen-container">
+                            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=600&h=3000&auto=format&fit=crop"
+                                alt="Marketing Project" class="long-img">
+                        </div>
+                        <div class="frame-content">
+                            <h4>Marketing 4</h4>
+                            <a href="#" class="visit-site-btn">Visit Campaign</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item marketing">
+                    <div class="mobile-frame">
+                        <div class="speaker-grill"></div>
+                        <div class="screen-container">
+                            <img src="https://images.unsplash.com/photo-1557838923-2985c318be48?q=80&w=600&h=3000&auto=format&fit=crop"
+                                alt="Marketing Project" class="long-img">
+                        </div>
+                        <div class="frame-content">
+                            <h4>Marketing 5</h4>
+                            <a href="#" class="visit-site-btn">Visit Campaign</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item marketing">
+                    <div class="mobile-frame">
+                        <div class="speaker-grill"></div>
+                        <div class="screen-container">
+                            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=600&h=3000&auto=format&fit=crop"
+                                alt="Marketing Project" class="long-img">
+                        </div>
+                        <div class="frame-content">
+                            <h4>Marketing 6</h4>
+                            <a href="#" class="visit-site-btn">Visit Campaign</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item marketing">
+                    <div class="mobile-frame">
+                        <div class="speaker-grill"></div>
+                        <div class="screen-container">
+                            <img src="https://images.unsplash.com/photo-1557838923-2985c318be48?q=80&w=600&h=3000&auto=format&fit=crop"
+                                alt="Marketing Project" class="long-img">
+                        </div>
+                        <div class="frame-content">
+                            <h4>Marketing 7</h4>
+                            <a href="#" class="visit-site-btn">Visit Campaign</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item marketing">
+                    <div class="mobile-frame">
+                        <div class="speaker-grill"></div>
+                        <div class="screen-container">
+                            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=600&h=3000&auto=format&fit=crop"
+                                alt="Marketing Project" class="long-img">
+                        </div>
+                        <div class="frame-content">
+                            <h4>Marketing 8</h4>
+                            <a href="#" class="visit-site-btn">Visit Campaign</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="load-more-container"
+                style="text-align: center; margin-top: 50px; width: 100%; display: flex; justify-content: center; gap: 20px;">
+                <button id="loadMoreBtn" class="filter-btn" style="padding: 12px 30px; font-size: 1.1rem;">Show
+                    More</button>
+                <button id="showLessBtn" class="filter-btn"
+                    style="padding: 12px 30px; font-size: 1.1rem; display: none;">Show Less</button>
+            </div>
+        </div>
+    </section>
+    <!-- About Agency Section -->
+    <section class="about-agency-section" id="about">
+        <div class="cn">
+            <h2 class="section-title">The <span>Core</span> Entity</h2>
+            <div class="about-grid">
+                <!-- Terminal Text Area -->
+                <div class="terminal-container">
+                    <div class="terminal-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="terminal-title">System // Octo Link</span>
+                    </div>
+                    <div class="terminal-body" id="typing-terminal">
+                        <span class="prompt">> Accessing Core Data...</span><br>
+                        <!-- Text will be typed by JS -->
+                        <span class="typed-text"></span><span class="cursor">_</span>
+                    </div>
+                </div>
+                <!-- 3D Hologram Area -->
+                <div class="hologram-container">
+                    <div class="holo-base"></div>
+                    <div class="holo-beam"></div>
+                    <!-- The 3D Object -->
+                    <div class="scene">
+                        <div class="cube-wrapper">
+                            <div class="hologram-ring ring-1"></div>
+                            <div class="hologram-ring ring-2"></div>
+                            <div class="hologram-ring ring-3"></div>
+                            <div class="hologram-core">
+                                <img src="imgs/logo2.png" alt="Octo Link Core" class="hologram-octopus">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Floating Glass Cards -->
+                    <div class="holo-card card-1">
+                        <h4>120+</h4>
+                        <p>Projects Deployed</p>
+                    </div>
+                    <div class="holo-card card-2">
+                        <h4>50+</h4>
+                        <p>Trusted Clients</p>
+                    </div>
+                    <div class="holo-card card-3">
+                        <h4>99%</h4>
+                        <p>Client Satisfaction</p>
+                    </div>
+                    <div class="holo-card card-4">
+                        <h4>24/7</h4>
+                        <p>Expert Support</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <canvas id="radarCanvas"></canvas>
+        <div class="cn">
+            <h2 class="section-title">Establish <span>Link</span></h2>
+            <div class="contact-grid">
+                <!-- Left: Radar Panel -->
+                <div class="radar-panel">
+                    <div class="radar-circle">
+                        <span class="rc-h"></span>
+                        <span class="rc-v"></span>
+                        <span class="rc-lbl rc-lbl-t">OCTO&#x2011;NET // ACTIVE</span>
+                        <span class="rc-lbl rc-lbl-b">LAT 23.4° · LON 45.2°</span>
+                    </div>
+                    <div class="radar-stats">
+                        <div class="rs-item">
+                            <span class="rs-lbl">PING</span>
+                            <span class="rs-val" id="pingDisplay">42ms</span>
+                        </div>
+                        <div class="rs-item">
+                            <span class="rs-lbl">SIGNAL</span>
+                            <span class="rs-val">98.7%</span>
+                        </div>
+                        <div class="rs-item">
+                            <span class="rs-lbl">CIPHER</span>
+                            <span class="rs-val">AES&#x2011;256</span>
+                        </div>
+                    </div>
+                    <div class="radar-contacts">
+                        <div class="rct-item">
+                            <span class="rct-dot"></span>
+                            <span>hello@octolink.io</span>
+                        </div>
+                        <div class="rct-item">
+                            <span class="rct-dot"></span>
+                            <span>+20 100 000 0000</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Right: Terminal Form -->
+                <div class="qt-terminal">
+                    <div class="qt-topbar">
+                        <div class="qt-bars">
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                        <span class="qt-tb-title">QUANTUM UPLINK TERMINAL v2.4</span>
+                        <span class="qt-online">● ONLINE</span>
+                    </div>
+                    <form class="qt-form" id="contactForm" novalidate>
+                        <div class="qt-field">
+                            <span class="qt-num">01</span>
+                            <div class="qt-group">
+                                <label class="qt-label">AGENT DESIGNATION</label>
+                                <input type="text" name="name" class="qt-input" placeholder="Enter your name...">
+                            </div>
+                            <div class="qt-accent"></div>
+                        </div>
+                        <div class="qt-field">
+                            <span class="qt-num">02</span>
+                            <div class="qt-group">
+                                <label class="qt-label">QUANTUM CHANNEL</label>
+                                <input type="email" name="email" class="qt-input" placeholder="your@email.com">
+                            </div>
+                            <div class="qt-accent"></div>
+                        </div>
+                        <div class="qt-field">
+                            <span class="qt-num">03</span>
+                            <div class="qt-group">
+                                <label class="qt-label">MISSION BRIEF</label>
+                                <textarea name="message" class="qt-input qt-ta" rows="4"
+                                    placeholder="Describe your mission objectives..."></textarea>
+                            </div>
+                            <div class="qt-accent"></div>
+                        </div>
+                        <button type="submit" class="qt-transmit-btn" id="qtTransmitBtn">
+                            <span class="qt-ring qr1"></span>
+                            <span class="qt-ring qr2"></span>
+                            <span class="qt-ring qr3"></span>
+                            <span class="qt-ico">⟡</span>
+                            <span class="qt-btn-lbl">INITIATE TRANSMISSION</span>
+                        </button>
+                    </form>
+                    <!-- Success State -->
+                    <div class="qt-success" id="qtSuccess">
+                        <div class="qt-beam"></div>
+                        <div class="qt-check">✓</div>
+                        <h3 class="qt-s-title">SIGNAL CONFIRMED</h3>
+                        <p class="qt-s-msg">Transmission received. Our operatives will establish<br>contact within 24
+                            orbital cycles.</p>
+                        <button class="qt-s-btn" id="qtReset">⟲&nbsp;&nbsp;NEW TRANSMISSION</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Site Footer -->
+    <footer class="site-footer">
+        <div class="footer-glow-line"></div>
+        <div class="cn">
+            <div class="footer-grid">
+                <!-- Brand -->
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="imgs/logo2.png" alt="Octo Link Logo">
+                        <span>Octo <strong>Link</strong></span>
+                    </div>
+                    <p class="footer-tagline">Engineering the future.<br>Dominating the market.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-btn" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-btn" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-btn" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                                <rect x="2" y="9" width="4" height="12" />
+                                <circle cx="4" cy="4" r="2" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-btn" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <!-- Navigate -->
+                <div class="footer-col">
+                    <h4 class="footer-col-title"><span>//</span> Navigate</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Our Work</a></li>
+                        <li><a href="#about">About Agency</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Services -->
+                <div class="footer-col">
+                    <h4 class="footer-col-title"><span>//</span> Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">Web Development</a></li>
+                        <li><a href="#services">Mobile Apps</a></li>
+                        <li><a href="#services">Digital Marketing</a></li>
+                        <li><a href="#services">SEO Optimization</a></li>
+                        <li><a href="#services">E-Commerce</a></li>
+                        <li><a href="#services">ERP &amp; CRM</a></li>
+                    </ul>
+                </div>
+                <!-- Contact -->
+                <div class="footer-col">
+                    <h4 class="footer-col-title"><span>//</span> Get In Touch</h4>
+                    <ul class="footer-contact-list">
+                        <li><span class="fct-dot"></span><span>hello@octolink.io</span></li>
+                        <li><span class="fct-dot"></span><span>+20 100 000 0000</span></li>
+                        <li><span class="fct-dot"></span><span>Cairo, Egypt</span></li>
+                    </ul>
+                    <a href="#contact" class="footer-cta">Start a Project <span>→</span></a>
+                </div>
+            </div>
+        </div>
+        <!-- Bottom Bar -->
+        <div class="footer-bottom">
+            <div class="cn">
+                <div class="footer-bottom-inner">
+                    <span class="footer-copy">© 2025 Octo Link. All systems operational.</span>
+                    <span class="footer-made">Engineered with precision &nbsp;·&nbsp; <strong>Octo Link</strong></span>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- From Uiverse.io by mrhyddenn -->
+    <script src="script.js"></script>
+</body>
+
+</html>
